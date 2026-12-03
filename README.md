@@ -1,1 +1,1 @@
-# cse-3150-fall-2026
+# CSE 3150: C++ Essentials
